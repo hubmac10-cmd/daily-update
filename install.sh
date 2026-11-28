@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-GITHUB_USER="TWOJ_NICK"
-GITHUB_REPO="TWOJE_REPO"
+GITHUB_USER="hubmac10-cmd"
+GITHUB_REPO="daily-update"
 GITHUB_BRANCH="main"
 
 RAW_BASE_URL="https://raw.githubusercontent.com/${GITHUB_USER}/${GITHUB_REPO}/${GITHUB_BRANCH}"
